@@ -16,8 +16,8 @@ more than a simple website — enterprise ERPs, HIMS, financial platforms, and b
 <p align="center"><i>Turning complex business processes into reliable software systems.</i></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-10%2B%20Years-06B6D4?style=flat-square&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Production%20Systems-15%2B%20Delivered-7C3AED?style=flat-square&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Experience-12%2B%20Years-06B6D4?style=flat-square&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Production%20Systems-20%2B%20Delivered-7C3AED?style=flat-square&labelColor=1a1a1a" />
   <img src="https://img.shields.io/badge/Domains-Healthcare%20%C2%B7%20Finance%20%C2%B7%20Manufacturing%20%C2%B7%20Retail-ad0f28?style=flat-square&labelColor=1a1a1a" />
 </p>
 
@@ -209,7 +209,6 @@ I don't just build features — I build systems that are **Reliable · Maintaina
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azizulbcse&show_icons=true&hide_border=true&bg_color=0D1117&title_color=06B6D4&icon_color=7C3AED&text_color=C9D1D9&ring_color=06B6D4" alt="Azizul's GitHub stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=azizulbcse&hide_border=true&background=0D1117&stroke=0D1117&ring=06B6D4&fire=7C3AED&currStreakLabel=06B6D4&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="Azizul's GitHub streak" height="165" />
 </p>
 
