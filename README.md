@@ -57,8 +57,8 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
 
 - **Challenge:** a shop needed an online store its own staff could run — in English and Bangla.
-- **Approach:** **Laravel 13 · PostgreSQL 18 · Filament 5** — an installable (PWA) storefront, two-tap WhatsApp ordering, a bilingual admin with Owner/Manager/Staff roles, and expense accounting with gap-free vouchers and posting control.
-- **Result:** shipped with **280+ automated tests**, verified nightly backups and a CI pipeline that publishes every release.
+- **Approach:** **Laravel 13 · PostgreSQL 18 · Filament 5** — an installable (PWA) storefront, two-tap WhatsApp ordering, a bilingual admin with Owner/Manager/Staff roles, and expense accounting with gap-free, QR-verifiable vouchers and posting control, and a privacy-first customer list (recorded consent, merge, erase on request).
+- **Result:** shipped with **300+ automated tests**, verified nightly backups and a CI pipeline that publishes every release.
 
 ### 🏭 Naogaon Accessories — Export-Buyer Website + Delivery-Challan ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
