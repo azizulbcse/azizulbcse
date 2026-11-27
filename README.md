@@ -83,7 +83,8 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 | **Prime Global Manufacturing** | Apparel sourcing | Corporate portal for a Bangladesh &amp; Hong Kong sourcing hub | [Live](https://primeglobalmfg.com) |
 | **Prolific Builders** | Construction | Corporate portal for an engineering and construction firm | [Live](https://prolificbd.org) |
 | **Glory IT Solutions** | IT services | Business website for a DevOps and cloud consultancy | [Live](https://gloryitsolutions.com) · [Repo](https://github.com/azizulbcse/gloryitsolutions) |
-| **Real Estate Management** | Real estate | Real estate management system | [Demo](https://hchousingltd.com) |
+| **Tobacco Free Bangladesh Platform** | Public health | Awareness website promoting tobacco-control advocacy in Bangladesh (2023) | [Repo](https://github.com/azizulbcse/tfbp.org) |
+| **Real Estate Management** | Real estate | Property, booking and client management for a housing company | [Demo](https://hchousingltd.com) |
 | **Inventory &amp; Stock Management** | Supply chain | Multi-warehouse stock valuation, reorder alerts, purchase/sales analytics | *Private deployment* |
 | **University of Dhaka — Electric Billing** | Education | Utility consumption tracking with custom tariffs and multi-department billing (C# .NET) | — |
 | **NITOR — Nursing &amp; Hospital Software** | Healthcare | Nursing workforce scheduling, extended into a full hospital management system (C# .NET) | — |
