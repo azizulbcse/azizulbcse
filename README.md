@@ -7,19 +7,28 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 </p>
 
 <p align="center">
-  <a href="https://fringebytetech.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-View%20Live%20Work-7C3AED?style=for-the-badge" /></a>
-  <a href="https://wa.me/8801728226580"><img src="https://img.shields.io/badge/WhatsApp-Start%20a%20Project-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="mailto:azizulbcse@gmail.com"><img src="https://img.shields.io/badge/Email-azizulbcse%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://fringebytetech.com/portfolio"><img alt="Portfolio: view live work" src="https://img.shields.io/badge/Portfolio-View%20Live%20Work-7C3AED?style=for-the-badge" /></a>
+  <a href="https://wa.me/8801728226580"><img alt="WhatsApp: start a project" src="https://img.shields.io/badge/WhatsApp-Start%20a%20Project-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:azizulbcse@gmail.com"><img alt="Email: azizulbcse@gmail.com" src="https://img.shields.io/badge/Email-azizulbcse%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-12%2B%20Years-06B6D4?style=flat-square&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Production%20Systems-20%2B%20Delivered-7C3AED?style=flat-square&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Based%20in-Dhaka%20(GMT%2B6)-ad0f28?style=flat-square&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Works%20in-English%20%C2%B7%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-555?style=flat-square&labelColor=1a1a1a" />
+  <img alt="Experience: 12+ years" src="https://img.shields.io/badge/Experience-12%2B%20Years-06B6D4?style=flat-square&labelColor=1a1a1a" />
+  <img alt="Production systems: 20+ delivered" src="https://img.shields.io/badge/Production%20Systems-20%2B%20Delivered-7C3AED?style=flat-square&labelColor=1a1a1a" />
+  <img alt="Based in Dhaka (GMT+6)" src="https://img.shields.io/badge/Based%20in-Dhaka%20(GMT%2B6)-ad0f28?style=flat-square&labelColor=1a1a1a" />
+  <img alt="Works in English and Bangla" src="https://img.shields.io/badge/Works%20in-English%20%C2%B7%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-555?style=flat-square&labelColor=1a1a1a" />
 </p>
 
 <p align="center">Founder, <a href="https://fringebytetech.com"><b>FringeByte Technologies</b></a> · Software Engineer, National Heart Foundation Hospital &amp; Research Institute</p>
+
+<p align="center">
+  🚀 <b>Recently shipped</b><br/>
+  <sub>
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a> — cooperative savings system &nbsp;·&nbsp;
+  <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce &nbsp;·&nbsp;
+  <b>Nov 2026</b> · <a href="https://karpas.com.bd">Karpas Bangla International</a> — relaunch
+  </sub>
+</p>
 
 ---
 
@@ -27,9 +36,9 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 
 | | |
 |---|---|
-| 🧪 **Tested, not hoped** | My products ship with automated test suites — 140+, 170+ and 280+ tests on recent builds — and CI pipelines that run them on every change. |
+| 🧪 **Tested, not hoped** | Every recent product ships with its own automated test suite — from 130+ to 300+ tests — and a CI pipeline that runs them on every change. |
 | 🔐 **Security from day one** | Security headers, rate-limited and spam-proof forms, private document storage, audit trails. In an independent review I found and closed a live PII leak of 13,000+ records. |
-| 🔄 **Modernize without downtime** | I migrate live systems module by module, with the old system running on the same production database — additive-only schema changes and no data loss. |
+| 🔄 **Modernize without downtime** | I migrate live systems module by module, with the old system running on the same production database — additive-only schema changes and no data loss. Most recently, a cooperative society's records moved to a rebuilt system with zero records lost. |
 | 📦 **Built to hand over** | In-app Bangla user manuals, role-based guides, verified backups and clean deployments, so your team can run the system without me. |
 | 🤝 **In it for the long run** | Core developer of a 34-module hospital system since 2014 — still running it, still improving it. |
 
@@ -71,6 +80,15 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 - **Approach:** **one Laravel 13 codebase** for both: a bilingual, SEO-ready buyer website whose content is managed from the ERP, an RFQ pipeline with file uploads, and QR-verifiable delivery challans.
 - **Result:** no developer needed to update the website, an audit trail on every change, **170+ automated tests** and an in-app Bangla user manual.
 
+### 🤝 Amra 11 Jon Somobay Somiti — Cooperative Savings System
+[Live](https://amra11jon.fringebytetech.com) · [Case Study](https://fringebytetech.com/services/somiti-software#case-study) · *Live since December 2026*
+
+<a href="https://fringebytetech.com/services/somiti-software#case-study"><img src="amra11jon-member-app.jpg" alt="Amra 11 Jon: a member's own account on a phone and the QR statement verification page (demo data)" width="720" /></a>
+
+- **Challenge:** a cooperative savings society ran on an ageing system only its committee could use — members had to call to ask what they had paid or still owed.
+- **Approach:** a from-scratch rebuild on **Laravel 13 · Filament 5** — member logins by mobile number, draft → posted deposits with receipts and duplicate warnings, instant SMS and email without a queue worker, QR-signed statements anyone can verify, and a ledger that builds itself from deposits, FDRs, land and expenses.
+- **Result:** every record migrated with **zero loss**, **130+ automated tests**, verified nightly backups, an installable app (PWA) and a role-aware Bangla user manual.
+
 ---
 
 ## 📁 More projects
@@ -85,13 +103,13 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 | **Prime Global Manufacturing** | Apparel sourcing | Corporate portal for a Bangladesh &amp; Hong Kong sourcing hub | [Live](https://primeglobalmfg.com) |
 | **Prolific Builders** | Construction | Corporate portal for an engineering and construction firm | [Live](https://prolificbd.org) |
 | **Glory IT Solutions** | IT services | Business website for a DevOps and cloud consultancy | [Live](https://gloryitsolutions.com) · [Repo](https://github.com/azizulbcse/gloryitsolutions) |
-| **Tobacco Free Bangladesh Platform** | Public health | Awareness website promoting tobacco-control advocacy in Bangladesh (2023) | [Repo](https://github.com/azizulbcse/tfbp.org) |
+| **Tobacco Free Bangladesh Platform** | Public health | Awareness website promoting tobacco-control advocacy in Bangladesh (2023) | — |
 | **Real Estate Management** | Real estate | Property, booking and client management for a housing company | [Demo](https://hchousingltd.com) |
 | **Inventory &amp; Stock Management** | Supply chain | Multi-warehouse stock valuation, reorder alerts, purchase/sales analytics | *Private deployment* |
 | **University of Dhaka — Electric Billing** | Education | Utility consumption tracking with custom tariffs and multi-department billing (C# .NET) | — |
 | **NITOR — Nursing &amp; Hospital Software** | Healthcare | Nursing workforce scheduling, extended into a full hospital management system (C# .NET) | — |
 | **Pharmacy &amp; Canteen Management** | Institutions | Real-time inventory and sales tracking for institutional pharmacy and canteen (C# .NET) | — |
-| **FringeByte Technologies** | My company | Bilingual, SEO-first Laravel 13 website with 140+ automated tests | [Live](https://fringebytetech.com) |
+| **FringeByte Technologies** | My company | Bilingual, SEO-first Laravel 13 website with 190+ automated tests | [Live](https://fringebytetech.com) |
 
 <details>
 <summary><b>🖼️ More screenshots</b></summary>
@@ -131,19 +149,24 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img alt="Filament" src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img alt="GitHub Actions CI" src="https://img.shields.io/badge/GitHub_Actions_CI-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+<p align="center">
+  <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 ---
@@ -155,7 +178,7 @@ Understand the business → Design the system & database → Build securely with
         → Deploy & hand over (manuals, backups) → Support & improve
 ```
 
-**Industries:** Healthcare &amp; HIMS · Finance &amp; Microfinance · ERP &amp; Accounting · Garments &amp; Manufacturing · Inventory &amp; Supply Chain · Institutions &amp; NGOs · Research &amp; M&amp;E (KoBoToolbox field data systems) · E-commerce
+**Industries:** Healthcare &amp; HIMS · Finance, Microfinance &amp; Cooperatives · ERP &amp; Accounting · Garments &amp; Manufacturing · Inventory &amp; Supply Chain · Institutions &amp; NGOs · Research &amp; M&amp;E (KoBoToolbox field data systems) · E-commerce
 
 **Ways to work together:** new builds (ERP, HIMS, e-commerce, websites) · modernizing legacy systems · ongoing maintenance &amp; support.
 
