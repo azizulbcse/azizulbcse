@@ -47,6 +47,8 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 ### 🫀 CHTB HIMS — Pediatric Hospital Information System
 [Case Study](https://fringebytetech.com/services/hospital-management-software#case-study) · *Private deployment*
 
+<img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="720" />
+
 - **Challenge:** Child Heart Trust Bangladesh needed OPD registration, prescriptions, diagnostics billing and income reporting in one reliable system.
 - **Approach:** an e-prescription canvas backed by a **20,000+ item medicine formulary**, doctor and lab revenue-share billing, QR-verifiable patient cards and prescriptions, and silent counter printing.
 - **Result:** one hub for reports and audit logs, a PostgreSQL-backed regression suite in a GitHub Actions CI pipeline, a hardened VPS deployment and a complete Bangla user manual.
