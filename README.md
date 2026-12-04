@@ -24,9 +24,9 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 <p align="center">
   🚀 <b>Recently shipped</b><br/>
   <sub>
+  <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a> — open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a> — cooperative savings system &nbsp;·&nbsp;
-  <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce &nbsp;·&nbsp;
-  <b>Nov 2026</b> · <a href="https://karpas.com.bd">Karpas Bangla International</a> — relaunch
+  <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce
   </sub>
 </p>
 
@@ -88,6 +88,19 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 - **Challenge:** a cooperative savings society ran on an ageing system only its committee could use — members had to call to ask what they had paid or still owed.
 - **Approach:** a from-scratch rebuild on **Laravel 13 · Filament 5** — member logins by mobile number, draft → posted deposits with receipts and duplicate warnings, instant SMS and email without a queue worker, QR-signed statements anyone can verify, and a ledger that builds itself from deposits, FDRs, land and expenses.
 - **Result:** every record migrated with **zero loss**, **130+ automated tests**, verified nightly backups, an installable app (PWA) and a role-aware Bangla user manual.
+
+---
+
+## 🌱 Open source
+
+### 📦 [laravel-bangla](https://github.com/azizulbcse/laravel-bangla) — Bangla for PHP &amp; Laravel
+[![Tests](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml/badge.svg)](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml) [![Packagist](https://img.shields.io/packagist/v/fringebyte/laravel-bangla.svg?label=packagist)](https://packagist.org/packages/fringebyte/laravel-bangla)
+
+The helpers every Bangladeshi app ends up rewriting, extracted from my production systems: Taka in lakh/crore (`৳ ১৯,৬৪,০০০`), amounts in words for receipts and vouchers (*আট লক্ষ এক হাজার … টাকা মাত্র*), Bangla digits and dates, and Bangladeshi mobile numbers normalized from any format with operator detection. Blade directives and a `bd_mobile` validation rule for Laravel; **zero dependencies, 100+ tests, PHPStan level max**, CI on PHP 8.2 – 8.5.
+
+```bash
+composer require fringebyte/laravel-bangla
+```
 
 ---
 
