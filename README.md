@@ -87,7 +87,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 
 - **Challenge:** a cooperative savings society ran on an ageing system only its committee could use — members had to call to ask what they had paid or still owed.
 - **Approach:** a from-scratch rebuild on **Laravel 13 · Filament 5** — member logins by mobile number, draft → posted deposits with receipts and duplicate warnings, instant SMS and email without a queue worker, QR-signed statements anyone can verify, and a ledger that builds itself from deposits, FDRs, land and expenses.
-- **Result:** every record migrated with **zero loss**, **130+ automated tests**, verified nightly backups, an installable app (PWA) and a role-aware Bangla user manual.
+- **Result:** every record migrated with **zero loss**, **130+ automated tests**, a backup every night with the last 30 days kept, an installable app (PWA) and a role-aware Bangla user manual.
 
 ---
 
