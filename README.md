@@ -97,6 +97,21 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 <summary><b>🖼️ More screenshots</b></summary>
 <br/>
 
+**CHTB HIMS — OPD ticket directory with revenue split**<br/>
+<img src="chtb-hims-opd-tickets.jpg" alt="CHTB HIMS OPD ticket directory with revenue split and filters" width="720" />
+
+**CHTB HIMS — today's live patient queue**<br/>
+<img src="chtb-hims-patient-queue.jpg" alt="CHTB HIMS today's patient queue, connected live to reception" width="720" />
+
+**CHTB HIMS — diagnostic test orders & revenue share**<br/>
+<img src="chtb-hims-test-orders.jpg" alt="CHTB HIMS test orders list with doctor/lab revenue share" width="720" />
+
+**CHTB HIMS — multi-source income report**<br/>
+<img src="chtb-hims-income-report.jpg" alt="CHTB HIMS income report across OPD, test and PVC card revenue" width="720" />
+
+**CHTB HIMS — tamper-evident activity log**<br/>
+<img src="chtb-hims-activity-log.jpg" alt="CHTB HIMS activity log with chain-integrity verification" width="720" />
+
 **Karpas Bangla International — relaunched Nov 2026**<br/>
 <a href="https://karpas.com.bd"><img src="karpas-website.jpg" alt="Karpas Bangla International website homepage" width="720" /></a>
 
