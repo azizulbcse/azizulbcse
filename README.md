@@ -109,7 +109,7 @@ composer require fringebyte/laravel-bangla
 | Project | Industry | What I built | Links |
 |---|---|---|---|
 | **NHCSBD MIMS** | Microfinance | Member-finance ERP: deposits, EMI loans, phase-based income distribution, treasury, QR-verifiable statements | [Live](https://nhcsbd.org) · [Case Study](https://fringebytetech.com/services/erp-software#case-study) |
-| **BACTA** | Medical association | National surgical-statistics registry, member intake workflow, journal archive (Laravel 13) | [Live](https://bactabd.org) · [Case Study](https://fringebytetech.com/services/website-development#case-study) |
+| **BACTA** | Medical association | National surgical-statistics registry, member intake workflow, journal archive with content-verified ZIP uploads and private member-only documents (Laravel 13) | [Live](https://bactabd.org) · [Case Study](https://fringebytetech.com/services/website-development#case-study) |
 | **Dr. Prodip — Smart Prescription** | Healthcare | Doctor portfolio + e-prescription clinic system with QR-verified prescriptions | [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study) |
 | **Tawwab Trade Center** | Trading | Stock, sales, dues and accounts system with SMS receipts — replaced paper registers (live since Sep 2024) | [Case Study](https://fringebytetech.com/services/inventory-accounting-software#case-study) |
 | **Karpas Bangla International** | Textile &amp; jute export | Export-sourcing website — first built in 2022, rebuilt on Laravel 13 and relaunched in Nov 2026 with a working enquiry form, SEO and security hardening | [Live](https://karpas.com.bd) |
