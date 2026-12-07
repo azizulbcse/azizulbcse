@@ -24,6 +24,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 <p align="center">
   🚀 <b>Recently shipped</b><br/>
   <sub>
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a> — invoices, expenses &amp; profit tracking &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a> — open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a> — cooperative savings system &nbsp;·&nbsp;
   <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce
@@ -108,6 +109,7 @@ composer require fringebyte/laravel-bangla
 
 | Project | Industry | What I built | Links |
 |---|---|---|---|
+| **FringeByte Technologies** | My company | Bilingual (English · বাংলা), SEO-first Laravel 13 website, plus a private office system that runs the business: clients, yearly domain &amp; hosting renewals, QR-verifiable money receipts, invoices with a share link and bKash/Nagad payment, expenses and monthly profit &amp; loss — 300+ automated tests | [Live](https://fringebytetech.com) · *Office system is private* |
 | **NHCSBD MIMS** | Microfinance | Member-finance ERP: deposits, EMI loans, phase-based income distribution, treasury, QR-verifiable statements | [Live](https://nhcsbd.org) · [Case Study](https://fringebytetech.com/services/erp-software#case-study) |
 | **BACTA** | Medical association | National surgical-statistics registry, member intake workflow, journal archive with content-verified ZIP uploads and private member-only documents (Laravel 13) | [Live](https://bactabd.org) · [Case Study](https://fringebytetech.com/services/website-development#case-study) |
 | **Dr. Prodip — Smart Prescription** | Healthcare | Doctor portfolio + e-prescription clinic system with QR-verified prescriptions | [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study) |
@@ -116,13 +118,21 @@ composer require fringebyte/laravel-bangla
 | **Prime Global Manufacturing** | Apparel sourcing | Corporate portal for a Bangladesh &amp; Hong Kong sourcing hub | [Live](https://primeglobalmfg.com) |
 | **Prolific Builders** | Construction | Corporate portal for an engineering and construction firm | [Live](https://prolificbd.org) |
 | **Glory IT Solutions** | IT services | Business website for a DevOps and cloud consultancy | [Live](https://gloryitsolutions.com) · [Repo](https://github.com/azizulbcse/gloryitsolutions) |
+
+<details>
+<summary><b>🗂️ Earlier projects</b></summary>
+<br/>
+
+| Project | Industry | What I built | Links |
+|---|---|---|---|
 | **Tobacco Free Bangladesh Platform** | Public health | Awareness website promoting tobacco-control advocacy in Bangladesh (2023) | — |
 | **Real Estate Management** | Real estate | Property, booking and client management for a housing company | [Demo](https://hchousingltd.com) |
 | **Inventory &amp; Stock Management** | Supply chain | Multi-warehouse stock valuation, reorder alerts, purchase/sales analytics | *Private deployment* |
 | **University of Dhaka — Electric Billing** | Education | Utility consumption tracking with custom tariffs and multi-department billing (C# .NET) | — |
 | **NITOR — Nursing &amp; Hospital Software** | Healthcare | Nursing workforce scheduling, extended into a full hospital management system (C# .NET) | — |
 | **Pharmacy &amp; Canteen Management** | Institutions | Real-time inventory and sales tracking for institutional pharmacy and canteen (C# .NET) | — |
-| **FringeByte Technologies** | My company | Bilingual, SEO-first Laravel 13 website with 190+ automated tests | [Live](https://fringebytetech.com) |
+
+</details>
 
 <details>
 <summary><b>🖼️ More screenshots</b></summary>
