@@ -116,7 +116,6 @@ composer require fringebyte/laravel-bangla
 | **Tawwab Trade Center** | Trading | Stock, sales, dues and accounts system with SMS receipts — replaced paper registers (live since Sep 2024) | [Case Study](https://fringebytetech.com/services/inventory-accounting-software#case-study) |
 | **Karpas Bangla International** | Textile &amp; jute export | Export-sourcing website — first built in 2022, rebuilt on Laravel 13 and relaunched in Nov 2026 with a working enquiry form, SEO and security hardening | [Live](https://karpas.com.bd) |
 | **Prime Global Manufacturing** | Apparel sourcing | Corporate portal for a Bangladesh &amp; Hong Kong sourcing hub | [Live](https://primeglobalmfg.com) |
-| **Prolific Builders** | Construction | Corporate portal for an engineering and construction firm | [Live](https://prolificbd.org) |
 | **Glory IT Solutions** | IT services | Business website for a DevOps and cloud consultancy | [Live](https://gloryitsolutions.com) · [Repo](https://github.com/azizulbcse/gloryitsolutions) |
 
 <details>
