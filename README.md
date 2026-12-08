@@ -14,7 +14,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 
 <p align="center">
   <img alt="Experience: 12+ years" src="https://img.shields.io/badge/Experience-12%2B%20Years-06B6D4?style=flat-square&labelColor=1a1a1a" />
-  <img alt="Production systems: 20+ delivered" src="https://img.shields.io/badge/Production%20Systems-20%2B%20Delivered-7C3AED?style=flat-square&labelColor=1a1a1a" />
+  <img alt="Built: 50+ websites and 20+ software systems" src="https://img.shields.io/badge/Built-50%2B%20Websites%20%C2%B7%2020%2B%20Software%20Systems-7C3AED?style=flat-square&labelColor=1a1a1a" />
   <img alt="Based in Dhaka (GMT+6)" src="https://img.shields.io/badge/Based%20in-Dhaka%20(GMT%2B6)-ad0f28?style=flat-square&labelColor=1a1a1a" />
   <img alt="Works in English and Bangla" src="https://img.shields.io/badge/Works%20in-English%20%C2%B7%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-555?style=flat-square&labelColor=1a1a1a" />
 </p>
@@ -126,7 +126,7 @@ composer require fringebyte/laravel-bangla
 | Project | Industry | What I built | Links |
 |---|---|---|---|
 | **Tobacco Free Bangladesh Platform** | Public health | Awareness website promoting tobacco-control advocacy in Bangladesh (2023) | — |
-| **Real Estate Management** | Real estate | Property, booking and client management for a housing company | [Demo](https://hchousingltd.com) |
+| **Haven City Housing Ltd.** | Real estate | Company website, plus a property, booking and client management system (built through a partner agency) — both maintained by me today | [Live](https://hchousingltd.com) · *System is private* |
 | **Inventory &amp; Stock Management** | Supply chain | Multi-warehouse stock valuation, reorder alerts, purchase/sales analytics | *Private deployment* |
 | **University of Dhaka — Electric Billing** | Education | Utility consumption tracking with custom tariffs and multi-department billing (C# .NET) | — |
 | **NITOR — Nursing &amp; Hospital Software** | Healthcare | Nursing workforce scheduling, extended into a full hospital management system (C# .NET) | — |
@@ -205,7 +205,7 @@ Understand the business → Design the system & database → Build securely with
 
 **Ways to work together:** new builds (ERP, HIMS, e-commerce, websites) · modernizing legacy systems · ongoing maintenance &amp; support.
 
-<p align="center"><sub>Most production code lives in private client repositories — links above lead to live systems and detailed case studies.</sub></p>
+<p align="center"><sub>Most production code lives in private client repositories — links above lead to live systems and detailed case studies. Many more websites were built white-label for other agencies and stay unlisted.</sub></p>
 
 ---
 
