@@ -77,7 +77,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 
 <img src="naogaon-website.jpg" alt="Naogaon Accessories corporate website — desktop (English) and mobile (Bangla)" width="720" />
 
-- **Challenge:** an OEKO-TEX®-certified garment-accessories manufacturer needed to win foreign buyers online and run its challans and factories in one place.
+- **Challenge:** an export-focused garment-accessories manufacturer needed to win foreign buyers online and run its challans and factories in one place.
 - **Approach:** **one Laravel 13 codebase** for both: a bilingual, SEO-ready buyer website whose content is managed from the ERP, an RFQ pipeline with file uploads, and QR-verifiable delivery challans.
 - **Result:** no developer needed to update the website, an audit trail on every change, **170+ automated tests** and an in-app Bangla user manual.
 
