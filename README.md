@@ -24,7 +24,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 <p align="center">
   🚀 <b>Recently shipped</b><br/>
   <sub>
-  <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a> — invoices, expenses &amp; profit tracking &nbsp;·&nbsp;
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a> — quotations, client ledgers &amp; a cash book &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a> — open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a> — cooperative savings system &nbsp;·&nbsp;
   <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce
@@ -90,6 +90,28 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 - **Approach:** a from-scratch rebuild on **Laravel 13 · Filament 5** — member logins by mobile number, draft → posted deposits with receipts and duplicate warnings, instant SMS and email without a queue worker, QR-signed statements anyone can verify, and a ledger that builds itself from deposits, FDRs, land and expenses.
 - **Result:** every record migrated with **zero loss**, **130+ automated tests**, a backup every night with the last 30 days kept, an installable app (PWA) and a role-aware Bangla user manual.
 
+### 🏢 FringeByte Technologies — Bilingual Company Website + Private Office System
+[Live](https://fringebytetech.com) · *My own company · office system is private*
+
+<a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website — English on desktop, Bangla on mobile" width="720" /></a>
+
+- **Challenge:** a software company has to prove what it sells — a website that ranks in two languages, and a back office that runs the business without spreadsheets.
+- **Approach:** **Laravel 13 · PHP 8.5 · Tailwind · Alpine** — English and Bangla pages with hreflang and structured data, a blog with an Atom feed, `security.txt` and `llms.txt`; behind it an office system that follows every enquiry to a quotation, project, invoice and QR-verifiable money receipt, with client ledgers, a cash book, profit &amp; loss, and cookie-free visitor counts.
+- **Result:** Google PageSpeed **100 / 100 / 100 / 100** on mobile (Dec 2026), **360+ automated tests**, a CI pipeline that tests and publishes every release, nightly database backups, and a full security review with password re-entry on every destructive action.
+
+---
+
+## ✍️ Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [How much does custom software cost in Bangladesh? 6 things that decide the price](https://fringebytetech.com/blog/custom-software-cost-bangladesh) · <sub>08 Dec 2026</sub>
+- [Ready-made or custom software: which is right for your business?](https://fringebytetech.com/blog/ready-made-vs-custom-software) · <sub>08 Dec 2026</sub>
+- [Hospital Management Software in Bangladesh: 10 Things to Check Before You Buy](https://fringebytetech.com/blog/hospital-management-software-checklist) · <sub>08 Dec 2026</sub>
+- [How Long Does a Business Website Take in Bangladesh, and What Affects the Cost?](https://fringebytetech.com/blog/business-website-cost-timeline) · <sub>08 Dec 2026</sub>
+<!-- BLOG-POST-LIST:END -->
+
+<sub>Updated automatically every week from <a href="https://fringebytetech.com/blog">fringebytetech.com/blog</a>.</sub>
+
 ---
 
 ## 🌱 Open source
@@ -109,7 +131,6 @@ composer require fringebyte/laravel-bangla
 
 | Project | Industry | What I built | Links |
 |---|---|---|---|
-| **FringeByte Technologies** | My company | Bilingual (English · বাংলা), SEO-first Laravel 13 website, plus a private office system that runs the business: clients, yearly domain &amp; hosting renewals, QR-verifiable money receipts, invoices with a share link and bKash/Nagad payment, expenses and monthly profit &amp; loss — 300+ automated tests | [Live](https://fringebytetech.com) · *Office system is private* |
 | **NHCSBD MIMS** | Microfinance | Member-finance ERP: deposits, EMI loans, phase-based income distribution, treasury, QR-verifiable statements | [Live](https://nhcsbd.org) · [Case Study](https://fringebytetech.com/services/erp-software#case-study) |
 | **BACTA** | Medical association | National surgical-statistics registry, member intake workflow, journal archive with content-verified ZIP uploads and private member-only documents (Laravel 13) | [Live](https://bactabd.org) · [Case Study](https://fringebytetech.com/services/website-development#case-study) |
 | **Dr. Prodip — Smart Prescription** | Healthcare | Doctor portfolio + e-prescription clinic system with QR-verified prescriptions | [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study) |
@@ -160,9 +181,6 @@ composer require fringebyte/laravel-bangla
 
 **Tawwab Trade Center — sales entry**<br/>
 <img src="ttc-sales-entry.png" alt="Tawwab Trade Center sales entry screen" width="720" />
-
-**FringeByte Technologies — company website**<br/>
-<a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website — homepage" width="720" /></a>
 
 </details>
 
