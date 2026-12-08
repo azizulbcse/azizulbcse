@@ -1,0 +1,36 @@
+name: Latest blog posts
+
+# Every Monday morning in Dhaka (Sunday 22:00 UTC), or by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "0 22 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-posts
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Write the newest articles into README.md
+        run: python3 .github/scripts/update_blog_posts.py
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Latest blog posts"
+          git push
