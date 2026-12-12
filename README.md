@@ -94,6 +94,8 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 ### 🫀 Dr. Prodip Kumar Biswas — Doctor Portfolio &amp; Smart Prescription System
 [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
 
+<a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="720" /></a>
+
 - **Challenge:** a pediatric cardiac surgeon needed a public, search-ranking portfolio and a clinic system his front desk and assistants could run day to day — appointments, patient records, prescriptions and billing — on ordinary shared hosting with no SSH access.
 - **Approach:** **Laravel 13 · PHP 8.5 · MySQL** — a QR-verifiable e-prescription canvas with a weight-based pediatric dose calculator, role-based patient/visit/billing workflows, a bilingual (English/Bangla) content system covering 20+ surgical procedures and patient conditions for SEO, and a cron-driven CI/CD pipeline with commit-gated testing and automatic rollback on a failed deploy.
 - **Result:** **500+ automated tests**, nightly database backups behind a password-gated admin panel, forced HTTPS with HSTS, and zero-downtime deploys that recover on their own if one fails.
