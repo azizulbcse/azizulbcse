@@ -27,6 +27,7 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a> — quotations, client ledgers &amp; a cash book &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a> — open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a> — cooperative savings system &nbsp;·&nbsp;
+  <b>Dec 2026</b> · <a href="https://prodipkbiswas.com">Dr. Prodip Kumar Biswas</a> — bilingual SEO content &amp; self-healing deploys &nbsp;·&nbsp;
   <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a> — e-commerce
   </sub>
 </p>
@@ -90,6 +91,13 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 - **Approach:** a from-scratch rebuild on **Laravel 13 · Filament 5** — member logins by mobile number, draft → posted deposits with receipts and duplicate warnings, instant SMS and email without a queue worker, QR-signed statements anyone can verify, and a ledger that builds itself from deposits, FDRs, land and expenses.
 - **Result:** every record migrated with **zero loss**, **130+ automated tests**, a backup every night with the last 30 days kept, an installable app (PWA) and a role-aware Bangla user manual.
 
+### 🫀 Dr. Prodip Kumar Biswas — Doctor Portfolio &amp; Smart Prescription System
+[Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
+
+- **Challenge:** a pediatric cardiac surgeon needed a public, search-ranking portfolio and a clinic system his front desk and assistants could run day to day — appointments, patient records, prescriptions and billing — on ordinary shared hosting with no SSH access.
+- **Approach:** **Laravel 13 · PHP 8.5 · MySQL** — a QR-verifiable e-prescription canvas with a weight-based pediatric dose calculator, role-based patient/visit/billing workflows, a bilingual (English/Bangla) content system covering 20+ surgical procedures and patient conditions for SEO, and a cron-driven CI/CD pipeline with commit-gated testing and automatic rollback on a failed deploy.
+- **Result:** **500+ automated tests**, nightly database backups behind a password-gated admin panel, forced HTTPS with HSTS, and zero-downtime deploys that recover on their own if one fails.
+
 ### 🏢 FringeByte Technologies — Bilingual Company Website + Private Office System
 [Live](https://fringebytetech.com) · *My own company · office system is private*
 
@@ -133,7 +141,6 @@ composer require fringebyte/laravel-bangla
 |---|---|---|---|
 | **NHCSBD MIMS** | Microfinance | Member-finance ERP: deposits, EMI loans, phase-based income distribution, treasury, QR-verifiable statements | [Live](https://nhcsbd.org) · [Case Study](https://fringebytetech.com/services/erp-software#case-study) |
 | **BACTA** | Medical association | National surgical-statistics registry, member intake workflow, journal archive with content-verified ZIP uploads and private member-only documents (Laravel 13) | [Live](https://bactabd.org) · [Case Study](https://fringebytetech.com/services/website-development#case-study) |
-| **Dr. Prodip — Smart Prescription** | Healthcare | Doctor portfolio + e-prescription clinic system with QR-verified prescriptions | [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study) |
 | **Tawwab Trade Center** | Trading | Stock, sales, dues and accounts system with SMS receipts — replaced paper registers (live since Sep 2024) | [Case Study](https://fringebytetech.com/services/inventory-accounting-software#case-study) |
 | **Karpas Bangla International** | Textile &amp; jute export | Export-sourcing website — first built in 2022, rebuilt on Laravel 13 and relaunched in Nov 2026 with a working enquiry form, SEO and security hardening | [Live](https://karpas.com.bd) |
 | **Prime Global Manufacturing** | Apparel sourcing | Corporate portal for a Bangladesh &amp; Hong Kong sourcing hub | [Live](https://primeglobalmfg.com) |
