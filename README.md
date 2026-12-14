@@ -114,10 +114,10 @@ from legacy-system modernization to complete ERPs, e-commerce and institutional 
 ## ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Starting an Online Store in Bangladesh: What Your E-commerce Website Really Needs](https://fringebytetech.com/blog/ecommerce-website-bangladesh-guide) · <sub>09 Dec 2026</sub>
+- [Moving Your Somiti’s Accounts to Software: What to Know Before You Switch](https://fringebytetech.com/blog/somiti-software-before-you-switch) · <sub>09 Dec 2026</sub>
+- [What Happens When Your Domain or Hosting Expires — and How to Make Sure It Never Does](https://fringebytetech.com/blog/domain-hosting-expiry-what-happens) · <sub>09 Dec 2026</sub>
 - [How much does custom software cost in Bangladesh? 6 things that decide the price](https://fringebytetech.com/blog/custom-software-cost-bangladesh) · <sub>08 Dec 2026</sub>
-- [Ready-made or custom software: which is right for your business?](https://fringebytetech.com/blog/ready-made-vs-custom-software) · <sub>08 Dec 2026</sub>
-- [Hospital Management Software in Bangladesh: 10 Things to Check Before You Buy](https://fringebytetech.com/blog/hospital-management-software-checklist) · <sub>08 Dec 2026</sub>
-- [How Long Does a Business Website Take in Bangladesh, and What Affects the Cost?](https://fringebytetech.com/blog/business-website-cost-timeline) · <sub>08 Dec 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated automatically every week from <a href="https://fringebytetech.com/blog">fringebytetech.com/blog</a>.</sub>
