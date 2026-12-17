@@ -24,7 +24,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <p align="center">
   🚀 <b>Recently shipped</b><br/>
   <sub>
-  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: online checkout and purchase work orders &nbsp;·&nbsp;
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: one-tap Buy now, a self-updating FAQ and offer cards you can shop from &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a>: quotations, client ledgers and a cash book &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a>, an open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a>, a cooperative savings system &nbsp;·&nbsp;
@@ -71,8 +71,8 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
 
 - **Problem:** a shop wanted an online store its own staff could run, in English and Bangla.
-- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app (PWA), takes orders through checkout or WhatsApp, with cash on delivery or Bangla QR payment, and alerts the team by email and Telegram. The admin is bilingual with Owner, Manager and Staff roles. Expense vouchers are numbered without gaps and checkable by QR, purchase work orders go through three approvals before they get a number, investors get one-page PDF money receipts, and the customer list records consent and can merge or erase a customer on request.
-- **Result:** **590+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
+- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app (PWA), takes orders through checkout, a one-tap Buy now or WhatsApp, with cash on delivery or Bangla QR payment, and alerts the team by email and Telegram. Product pictures of any shape are fitted into square copies without cropping, sized for each screen, and the offer cards show the live discount and end date with their own Add to cart. The team writes the FAQ in the admin, and answers fill in delivery charges and days from the settings, so they never go out of date. The admin is bilingual with Owner, Manager and Staff roles. Expense vouchers are numbered without gaps and checkable by QR, purchase work orders go through three approvals before they get a number, investors get one-page PDF money receipts, and the customer list records consent and can merge or erase a customer on request.
+- **Result:** **620+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
 
 ### 🏭 Naogaon Accessories: buyer website and delivery-challan ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
