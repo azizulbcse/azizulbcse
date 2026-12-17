@@ -22,32 +22,31 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <p align="center">Founder, <a href="https://fringebytetech.com"><b>FringeByte Technologies</b></a> · Software Engineer, National Heart Foundation Hospital &amp; Research Institute</p>
 
 <p align="center">
-  🚀 <b>Recently shipped</b><br/>
+  <b>Recently shipped</b><br/>
   <sub>
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: one-tap Buy now, a self-updating FAQ and offer cards you can shop from &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a>: quotations, client ledgers and a cash book &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a>, an open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a>, a cooperative savings system &nbsp;·&nbsp;
-  <b>Dec 2026</b> · <a href="https://prodipkbiswas.com">Dr. Prodip Kumar Biswas</a>: bilingual SEO content and self-healing deploys &nbsp;·&nbsp;
-  <b>Nov 2026</b> · <a href="https://muslimummahmart.com">Muslim Ummah Mart</a>, an online store
+  <b>Dec 2026</b> · <a href="https://prodipkbiswas.com">Dr. Prodip Kumar Biswas</a>: bilingual SEO content and self-healing deploys
   </sub>
 </p>
 
 ---
 
-## ✅ Why clients work with me
+## Why clients work with me
 
 | | |
 |---|---|
-| 🧪 **Tests on every project** | Each recent project has its own automated test suite (130 to 500+ tests) and a CI pipeline that runs it on every change. |
-| 🔐 **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
-| 🔄 **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
-| 📦 **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
-| 🤝 **I stay** | I have been the core developer of a 34-module hospital system since 2014, and I still run and improve it. |
+| **Tests on every project** | Each recent project has its own automated test suite (130 to 620+ tests) and a CI pipeline that runs it on every change. |
+| **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
+| **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
+| **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
+| **I stay** | I have been the core developer of a 34-module hospital system since 2014, and I still run and improve it. |
 
 ---
 
-## ⭐ Main work
+## Main work
 
 ### 🏥 National Heart Foundation Hospital: 34-module HMS, desktop to web
 [Case Study](https://github.com/azizulbcse/nhfri-hims-case-study) · *Internal system*
@@ -70,8 +69,8 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
 
-- **Problem:** a shop wanted an online store its own staff could run, in English and Bangla.
-- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app (PWA), takes orders through checkout, a one-tap Buy now or WhatsApp, with cash on delivery or Bangla QR payment, and alerts the team by email and Telegram. Product pictures of any shape are fitted into square copies without cropping, sized for each screen, and the offer cards show the live discount and end date with their own Add to cart. The team writes the FAQ in the admin, and answers fill in delivery charges and days from the settings, so they never go out of date. The admin is bilingual with Owner, Manager and Staff roles. Expense vouchers are numbered without gaps and checkable by QR, purchase work orders go through three approvals before they get a number, investors get one-page PDF money receipts, and the customer list records consent and can merge or erase a customer on request.
+- **Problem:** a halal honey, ghee and spice brand wanted its own online store, in English and Bangla, that its team could run without a developer.
+- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app. Customers order through checkout, a **one-tap Buy now** or WhatsApp and pay cash on delivery or by **Bangla QR**. Product photos of any shape become **square copies without cropping**, offer cards show the **live discount and days left**, and the FAQ takes delivery charges straight from the settings. The bilingual admin runs orders, stock, expenses, investor receipts and purchase work orders, each **checkable by QR**.
 - **Result:** **620+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
 
 ### 🏭 Naogaon Accessories: buyer website and delivery-challan ERP
@@ -92,7 +91,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** rebuilt from scratch on **Laravel 13 · Filament 5.** Members log in with their mobile number. Deposits go from draft to posted with receipts and a warning on duplicates, SMS and email go out at once without a queue worker, statements carry a signed QR code, and the ledger fills itself from deposits, FDRs, land and expenses.
 - **Result:** every record moved with **nothing lost**, **130+ automated tests**, a backup every night with 30 days kept, an installable app (PWA) and a Bangla manual that changes with the user's role.
 
-### 🫀 Dr. Prodip Kumar Biswas: doctor's website and prescription system
+### 🩺 Dr. Prodip Kumar Biswas: doctor's website and prescription system
 [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
 
 <a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="720" /></a>
@@ -112,12 +111,12 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 ---
 
-## ✍️ Latest from the blog
+## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
 - [Starting an Online Store in Bangladesh: What Your E-commerce Website Really Needs](https://fringebytetech.com/blog/ecommerce-website-bangladesh-guide) · <sub>09 Dec 2026</sub>
 - [Moving Your Somiti’s Accounts to Software: What to Know Before You Switch](https://fringebytetech.com/blog/somiti-software-before-you-switch) · <sub>09 Dec 2026</sub>
-- [What Happens When Your Domain or Hosting Expires — and How to Make Sure It Never Does](https://fringebytetech.com/blog/domain-hosting-expiry-what-happens) · <sub>09 Dec 2026</sub>
+- [What Happens When Your Domain or Hosting Expires, and How to Make Sure It Never Does](https://fringebytetech.com/blog/domain-hosting-expiry-what-happens) · <sub>09 Dec 2026</sub>
 - [How much does custom software cost in Bangladesh? 6 things that decide the price](https://fringebytetech.com/blog/custom-software-cost-bangladesh) · <sub>08 Dec 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
@@ -125,7 +124,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 ---
 
-## 🌱 Open source
+## Open source
 
 ### 📦 [laravel-bangla](https://github.com/azizulbcse/laravel-bangla): Bangla for PHP and Laravel
 [![Tests](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml/badge.svg)](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml) [![Packagist](https://img.shields.io/packagist/v/fringebyte/laravel-bangla.svg?label=packagist)](https://packagist.org/packages/fringebyte/laravel-bangla)
@@ -138,7 +137,7 @@ composer require fringebyte/laravel-bangla
 
 ---
 
-## 📁 More projects
+## More projects
 
 | Project | Industry | What I built | Links |
 |---|---|---|---|
@@ -150,7 +149,7 @@ composer require fringebyte/laravel-bangla
 | **Glory IT Solutions** | IT services | Business website for a DevOps and cloud consultancy | [Live](https://gloryitsolutions.com) · [Repo](https://github.com/azizulbcse/gloryitsolutions) |
 
 <details>
-<summary><b>🗂️ Earlier projects</b></summary>
+<summary><b>Earlier projects</b></summary>
 <br/>
 
 | Project | Industry | What I built | Links |
@@ -165,7 +164,7 @@ composer require fringebyte/laravel-bangla
 </details>
 
 <details>
-<summary><b>🖼️ More screenshots</b></summary>
+<summary><b>More screenshots</b></summary>
 <br/>
 
 **CHTB HIMS: OPD tickets with revenue split**<br/>
@@ -196,7 +195,7 @@ composer require fringebyte/laravel-bangla
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 <p align="center">
   <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
@@ -221,7 +220,7 @@ composer require fringebyte/laravel-bangla
 
 ---
 
-## 🧭 How I work
+## How I work
 
 ```text
 Understand the business → Design the system and database → Build it, with tests
@@ -236,11 +235,11 @@ Understand the business → Design the system and database → Build it, with te
 
 ---
 
-## 📬 Get in touch
+## Get in touch
 
 Have a system to build, or an old one to move to the web? Send me a few lines about what you need.
 
-- 💬 **WhatsApp:** [+880 1728-226580](https://wa.me/8801728226580)
-- 📧 **Email:** [azizulbcse@gmail.com](mailto:azizulbcse@gmail.com)
-- 💼 **LinkedIn:** [Md. Azizul Haque Sohel](https://www.linkedin.com/in/azizulhaquesohel/)
-- 🌐 **Company:** [FringeByte Technologies](https://fringebytetech.com) · [Services and case studies](https://fringebytetech.com/services) · [Portfolio](https://fringebytetech.com/portfolio)
+- **WhatsApp:** [+880 1728-226580](https://wa.me/8801728226580)
+- **Email:** [azizulbcse@gmail.com](mailto:azizulbcse@gmail.com)
+- **LinkedIn:** [Md. Azizul Haque Sohel](https://www.linkedin.com/in/azizulhaquesohel/)
+- **Company:** [FringeByte Technologies](https://fringebytetech.com) · [Services and case studies](https://fringebytetech.com/services) · [Portfolio](https://fringebytetech.com/portfolio)
