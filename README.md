@@ -42,16 +42,16 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 | **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
 | **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
 | **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
-| **I stay** | I have been the core developer of a 34-module hospital system since 2014, and I still run and improve it. |
+| **I stay** | I have been the core developer of a 42-module hospital system since 2014, and I still run and improve it. |
 
 ---
 
 ## Main work
 
-### 🏥 National Heart Foundation Hospital: 34-module HMS, desktop to web
+### 🏥 National Heart Foundation Hospital: 42-module HMS, desktop to web
 [Case Study](https://github.com/azizulbcse/nhfri-hims-case-study) · *Internal system*
 
-- **Problem:** a 34-module desktop hospital system (C# .NET, Oracle and SQL Server) running two hospital branches had to move to the web, and the hospital could not stop for even a day.
+- **Problem:** a 42-module desktop hospital system (C# .NET, Oracle) running two hospital branches had to move to the web, and the hospital could not stop for even a day.
 - **How:** a rebuild on **ASP.NET Core + React/Next.js**, one module at a time, on the same live database. Schema changes only add, and tables still shared with the old system use lock-and-retry.
 - **Done so far:** a staff portal with live OPD, IPD, CAG and CABG dashboards, appointments and consultants with SMS alerts, a public notice board, and a helpdesk where anyone can check a ticket by QR.
 
