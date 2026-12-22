@@ -24,7 +24,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <p align="center">
   <b>Recently shipped</b><br/>
   <sub>
-  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: work orders on the shop's own letterhead, one-tap Buy now and offer cards you can shop from &nbsp;·&nbsp;
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: free pickup from the shop at checkout, supplier records with opening balances, work orders on the shop's own letterhead &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a>: quotations, client ledgers and a cash book &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a>, an open-source package &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a>, a cooperative savings system &nbsp;·&nbsp;
@@ -38,7 +38,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 | | |
 |---|---|
-| **Tests on every project** | Each recent project has its own automated test suite (130 to 650+ tests) and a CI pipeline that runs it on every change. |
+| **Tests on every project** | Each recent project has its own automated test suite (130 to 670+ tests) and a CI pipeline that runs it on every change. |
 | **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
 | **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
 | **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
@@ -70,8 +70,8 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
 
 - **Problem:** a halal honey, ghee and spice brand wanted its own online store, in English and Bangla, that its team could run without a developer.
-- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app. Customers order through checkout, a **one-tap Buy now** or WhatsApp and pay cash on delivery or by **Bangla QR**. Product photos of any shape become **square copies without cropping**, offer cards show the **live discount and days left**, and the FAQ takes delivery charges straight from the settings. The bilingual admin runs orders, stock, expenses, investor receipts and purchase work orders, each **checkable by QR**.
-- **Result:** **650+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
+- **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app. Customers order through checkout, a **one-tap Buy now** or WhatsApp and pay cash on delivery or by **Bangla QR**, with home delivery or **free pickup from the shop**. Product photos of any shape become **square copies without cropping**, offer cards show the **live discount and days left**, and the FAQ takes delivery charges straight from the settings. The bilingual admin runs orders, stock, expenses, investor receipts, suppliers with their **opening balances** and purchase work orders, each **checkable by QR**.
+- **Result:** **670+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
 
 ### 🏭 Naogaon Accessories: buyer website and delivery-challan ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
