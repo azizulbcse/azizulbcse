@@ -61,7 +61,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="720" />
 
 - **Problem:** Child Heart Trust Bangladesh needed OPD registration, prescriptions, test billing and income reports in one system they could rely on.
-- **How:** an e-prescription screen with a **20,000+ item medicine list**, test billing that splits revenue between doctor and lab, patient cards and prescriptions anyone can verify by QR, and counter printing without print dialogs.
+- **How:** an e-prescription screen with a **20,000+ item medicine list** that learns each doctor's own habits, turning their most-used drug-and-dose combos into one-tap chips, test billing that splits revenue between doctor and lab, patient cards and prescriptions anyone can verify by QR, and counter printing without print dialogs.
 - **Result:** reports and audit logs in one place, a PostgreSQL test suite running in GitHub Actions, a locked-down VPS and a full Bangla user manual.
 
 ### 🛒 Muslim Ummah Mart: online store with a bilingual admin
