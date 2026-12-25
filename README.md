@@ -53,51 +53,81 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 Two hospital branches run on this system, so it moves from desktop to web one module at a time while the old one keeps running. Built with **ASP.NET Core, React and Oracle**.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### <img src="icons/heart-pulse.svg" width="24" height="24" align="top" alt="" /> CHTB HIMS: hospital system for a children's heart hospital
 [Case Study](https://fringebytetech.com/services/hospital-management-software#case-study) · *Private deployment*
 
-<img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="720" />
+<p><img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="400" /></p>
 
 Registration, prescriptions, test billing and income reports in one place. The prescription screen covers 20,000+ medicines and learns what each doctor uses most.
+
+</td>
+<td width="50%" valign="top">
 
 ### <img src="icons/shopping-cart.svg" width="24" height="24" align="top" alt="" /> Muslim Ummah Mart: online store with a bilingual admin
 [Live](https://muslimummahmart.com) · [Case Study](https://fringebytetech.com/services/ecommerce-website-development#case-study) · *Live since November 2026*
 
-<a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
+<a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="400" /></a>
 
 An English and Bangla store the client's own team runs, from orders and stock to suppliers. Built with **Laravel and PostgreSQL**, with 670+ automated tests.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### <img src="icons/factory.svg" width="24" height="24" align="top" alt="" /> Naogaon Accessories: buyer website and factory ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
 
-<img src="naogaon-website.jpg" alt="Naogaon Accessories corporate website, desktop in English and mobile in Bangla" width="720" />
+<p><img src="naogaon-website.jpg" alt="Naogaon Accessories corporate website, desktop in English and mobile in Bangla" width="400" /></p>
 
 Foreign buyers send quote requests on the website, and staff run the factories and delivery notes from the same **Laravel** system. 170+ automated tests.
 
-<details>
-<summary><b>Three more case studies: a savings society, a surgeon's website and clinic system, and my own company's site</b></summary>
-<br/>
-
-### <img src="icons/piggy-bank.svg" width="24" height="24" align="top" alt="" /> Amra 11 Jon Somobay Somiti: cooperative savings system
-[Live](https://amra11jon.fringebytetech.com) · [Case Study](https://fringebytetech.com/services/somiti-software#case-study) · *Live since December 2026*
-
-<a href="https://fringebytetech.com/services/somiti-software#case-study"><img src="amra11jon-member-app.jpg" alt="Amra 11 Jon: a member's own account on a phone and the QR statement verification page (demo data)" width="720" /></a>
-
-Members check their own savings and dues by phone instead of calling the committee. Every old record moved to the new **Laravel** system with nothing lost.
+</td>
+<td width="50%" valign="top">
 
 ### <img src="icons/stethoscope.svg" width="24" height="24" align="top" alt="" /> Dr. Prodip Kumar Biswas: doctor's website and prescription system
 [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
 
-<a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="720" /></a>
+<a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="400" /></a>
 
 A two-language website patients can find on Google, plus appointments, prescriptions and billing for the clinic. Built with **Laravel and MySQL**, with 500+ automated tests.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Two more: a savings society and my own company's site</b></summary>
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="icons/piggy-bank.svg" width="24" height="24" align="top" alt="" /> Amra 11 Jon Somobay Somiti: cooperative savings system
+[Live](https://amra11jon.fringebytetech.com) · [Case Study](https://fringebytetech.com/services/somiti-software#case-study) · *Live since December 2026*
+
+<a href="https://fringebytetech.com/services/somiti-software#case-study"><img src="amra11jon-member-app.jpg" alt="Amra 11 Jon: a member's own account on a phone and the QR statement verification page (demo data)" width="400" /></a>
+
+Members check their own savings and dues by phone instead of calling the committee. Every old record moved to the new **Laravel** system with nothing lost.
+
+</td>
+<td width="50%" valign="top">
 
 ### <img src="icons/building-2.svg" width="24" height="24" align="top" alt="" /> FringeByte Technologies: company website and private office system
 [Live](https://fringebytetech.com) · *My own company · the office system is private*
 
-<a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website, English on desktop and Bangla on mobile" width="720" /></a>
+<a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website, English on desktop and Bangla on mobile" width="400" /></a>
 
 My company's website and the private system behind it, from quotation to invoice and receipt. Scores 100 / 100 / 100 / 100 on Google PageSpeed for mobile (Dec 2026).
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -221,4 +251,5 @@ Have a system to build, or an old one to move to the web? Send me a few lines ab
 - **WhatsApp:** [+880 1728-226580](https://wa.me/8801728226580)
 - **Email:** [azizulbcse@gmail.com](mailto:azizulbcse@gmail.com)
 - **LinkedIn:** [Md. Azizul Haque Sohel](https://www.linkedin.com/in/azizulhaquesohel/)
+- **Outside Bangladesh?** [How I work with clients abroad](https://fringebytetech.com/international-clients): payment, NDA and time zone
 - **Company:** [FringeByte Technologies](https://fringebytetech.com) · [Services and case studies](https://fringebytetech.com/services) · [Portfolio](https://fringebytetech.com/portfolio)
