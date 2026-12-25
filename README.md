@@ -51,36 +51,28 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 ### <img src="icons/hospital.svg" width="24" height="24" align="top" alt="" /> National Heart Foundation Hospital: moving a 42-module system to the web
 [Case Study](https://github.com/azizulbcse/nhfri-hims-case-study) · *Internal system*
 
-- **Problem:** a desktop system (C# .NET, Oracle) running two hospital branches had to move to the web without stopping for a day.
-- **How:** a rebuild in ASP.NET Core and React/Next.js, one module at a time, on the same live database.
-- **Done so far:** a staff portal with live inpatient, outpatient and cardiac dashboards, appointments with SMS alerts, a notice board and a helpdesk.
+Two hospital branches run on this system, so it moves from desktop to web one module at a time while the old one keeps running. Built with **ASP.NET Core, React and Oracle**.
 
 ### <img src="icons/heart-pulse.svg" width="24" height="24" align="top" alt="" /> CHTB HIMS: hospital system for a children's heart hospital
 [Case Study](https://fringebytetech.com/services/hospital-management-software#case-study) · *Private deployment*
 
 <img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="720" />
 
-- **Problem:** a children's heart hospital needed registration, prescriptions, test billing and income reports in one place.
-- **How:** a prescription screen with 20,000+ medicines that learns what each doctor uses most, billing that splits income between doctor and lab, and prescriptions anyone can verify by QR code.
-- **Result:** one system for reports and audit logs, an automated test suite and a full user manual.
+Registration, prescriptions, test billing and income reports in one place. The prescription screen covers 20,000+ medicines and learns what each doctor uses most.
 
 ### <img src="icons/shopping-cart.svg" width="24" height="24" align="top" alt="" /> Muslim Ummah Mart: online store with a bilingual admin
 [Live](https://muslimummahmart.com) · [Case Study](https://fringebytetech.com/services/ecommerce-website-development#case-study) · *Live since November 2026*
 
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
 
-- **Problem:** a honey, ghee and spice brand wanted an online store its own team could run, in English and Bangla.
-- **How:** Laravel 13, PostgreSQL and Filament. Customers order through checkout, one-tap Buy now or WhatsApp, and pay by QR or cash on delivery. One admin covers orders, stock, expenses and suppliers.
-- **Result:** 670+ automated tests, encrypted off-site backups every week, and deploys that roll back if a release fails.
+An English and Bangla store the client's own team runs, from orders and stock to suppliers. Built with **Laravel and PostgreSQL**, with 670+ automated tests.
 
 ### <img src="icons/factory.svg" width="24" height="24" align="top" alt="" /> Naogaon Accessories: buyer website and factory ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
 
 <img src="naogaon-website.jpg" alt="Naogaon Accessories corporate website, desktop in English and mobile in Bangla" width="720" />
 
-- **Problem:** a garment-accessories exporter needed to reach foreign buyers and run its factories and delivery notes from one place.
-- **How:** one Laravel 13 codebase for both. Buyers send quote requests with files, and every delivery note can be checked by QR code.
-- **Result:** staff update the website themselves, every change is logged, and 170+ automated tests cover it.
+Foreign buyers send quote requests on the website, and staff run the factories and delivery notes from the same **Laravel** system. 170+ automated tests.
 
 <details>
 <summary><b>Three more case studies: a savings society, a surgeon's website and clinic system, and my own company's site</b></summary>
@@ -91,27 +83,21 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 <a href="https://fringebytetech.com/services/somiti-software#case-study"><img src="amra11jon-member-app.jpg" alt="Amra 11 Jon: a member's own account on a phone and the QR statement verification page (demo data)" width="720" /></a>
 
-- **Problem:** only the committee could use the old system. Members had to phone someone to ask what they had paid or owed.
-- **How:** rebuilt on Laravel 13 and Filament. Members log in with their mobile number, get SMS and email receipts, and download statements with a signed QR code.
-- **Result:** every record moved with nothing lost, 130+ automated tests and nightly backups.
+Members check their own savings and dues by phone instead of calling the committee. Every old record moved to the new **Laravel** system with nothing lost.
 
 ### <img src="icons/stethoscope.svg" width="24" height="24" align="top" alt="" /> Dr. Prodip Kumar Biswas: doctor's website and prescription system
 [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
 
 <a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="720" /></a>
 
-- **Problem:** a children's heart surgeon needed a website patients can find on Google, and a clinic system his staff could use every day, all on ordinary shared hosting.
-- **How:** Laravel 13 and MySQL. Appointments, patient records, billing and prescriptions with a dose calculator by child's weight, plus pages on 20+ operations and conditions in two languages.
-- **Result:** 500+ automated tests, nightly backups, and deploys that roll back if something breaks.
+A two-language website patients can find on Google, plus appointments, prescriptions and billing for the clinic. Built with **Laravel and MySQL**, with 500+ automated tests.
 
 ### <img src="icons/building-2.svg" width="24" height="24" align="top" alt="" /> FringeByte Technologies: company website and private office system
 [Live](https://fringebytetech.com) · *My own company · the office system is private*
 
 <a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website, English on desktop and Bangla on mobile" width="720" /></a>
 
-- **Problem:** my own company needed a site that ranks in two languages and a back office without spreadsheets.
-- **How:** Laravel 13, Tailwind and Alpine. The office system takes an enquiry through quotation, project, invoice and receipt, with client ledgers and a cash book.
-- **Result:** PageSpeed 100 / 100 / 100 / 100 on mobile (Dec 2026) and 390+ automated tests.
+My company's website and the private system behind it, from quotation to invoice and receipt. Scores 100 / 100 / 100 / 100 on Google PageSpeed for mobile (Dec 2026).
 
 </details>
 
