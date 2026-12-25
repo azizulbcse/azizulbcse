@@ -37,24 +37,25 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 | | |
 |---|---|
-| **Tests on every project** | Each recent project has its own automated test suite (130 to 670+ tests) and a CI pipeline that runs it on every change. |
-| **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
-| **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
-| **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
-| **I stay** | I have been the core developer of a 42-module hospital system since 2014, and I still run and improve it. |
+| <img src="icons/flask-conical.svg" width="20" height="20" align="top" alt="" />&nbsp; **Tests on every project** | Each recent project has its own automated test suite (130 to 670+ tests) and a CI pipeline that runs it on every change. |
+| <img src="icons/shield-check.svg" width="20" height="20" align="top" alt="" />&nbsp; **Security from the start** | Security headers, rate-limited forms that stop spam, private file storage and audit trails. In one independent review I found and closed a live leak of 13,000+ people's personal records. |
+| <img src="icons/refresh-cw.svg" width="20" height="20" align="top" alt="" />&nbsp; **Moving old systems without stopping them** | I move live systems one module at a time while the old system keeps running on the same database. Schema changes only add, never remove. The last move, a savings society's records, lost nothing. |
+| <img src="icons/gauge.svg" width="20" height="20" align="top" alt="" />&nbsp; **Fast pages** | My own company site scores 100 / 100 / 100 / 100 on Google PageSpeed for mobile (Dec 2026). |
+| <img src="icons/book-open.svg" width="20" height="20" align="top" alt="" />&nbsp; **Easy to hand over** | Bangla user manuals inside the app, guides for each role, checked backups and clean deploys. Your team can run the system without calling me. |
+| <img src="icons/handshake.svg" width="20" height="20" align="top" alt="" />&nbsp; **I stay** | I have been the core developer of a 42-module hospital system since 2014, and I still run and improve it. |
 
 ---
 
 ## Main work
 
-### 🏥 National Heart Foundation Hospital: 42-module HMS, desktop to web
+### <img src="icons/hospital.svg" width="24" height="24" align="top" alt="" /> National Heart Foundation Hospital: 42-module HMS, desktop to web
 [Case Study](https://github.com/azizulbcse/nhfri-hims-case-study) · *Internal system*
 
 - **Problem:** a 42-module desktop hospital system (C# .NET, Oracle) running two hospital branches had to move to the web, and the hospital could not stop for even a day.
 - **How:** a rebuild on **ASP.NET Core + React/Next.js**, one module at a time, on the same live database. Schema changes only add, and tables still shared with the old system use lock-and-retry.
 - **Done so far:** a staff portal with live OPD, IPD, CAG and CABG dashboards, appointments and consultants with SMS alerts, a public notice board, and a helpdesk where anyone can check a ticket by QR.
 
-### 🫀 CHTB HIMS: hospital system for a children's heart hospital
+### <img src="icons/heart-pulse.svg" width="24" height="24" align="top" alt="" /> CHTB HIMS: hospital system for a children's heart hospital
 [Case Study](https://fringebytetech.com/services/hospital-management-software#case-study) · *Private deployment*
 
 <img src="chtb-hims-dashboard.jpg" alt="CHTB HIMS admin dashboard" width="720" />
@@ -63,7 +64,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** an e-prescription screen with a **20,000+ item medicine list** that learns each doctor's own habits, turning their most-used drug-and-dose combos into one-tap chips, test billing that splits revenue between doctor and lab, patient cards and prescriptions anyone can verify by QR, and counter printing without print dialogs.
 - **Result:** reports and audit logs in one place, a PostgreSQL test suite running in GitHub Actions, a locked-down VPS and a full Bangla user manual.
 
-### 🛒 Muslim Ummah Mart: online store with a bilingual admin
+### <img src="icons/shopping-cart.svg" width="24" height="24" align="top" alt="" /> Muslim Ummah Mart: online store with a bilingual admin
 [Live](https://muslimummahmart.com) · [Case Study](https://fringebytetech.com/services/ecommerce-website-development#case-study) · *Live since November 2026*
 
 <a href="https://muslimummahmart.com"><img src="muslim-ummah-mart.jpg" alt="Muslim Ummah Mart online store on desktop and mobile" width="720" /></a>
@@ -72,7 +73,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** **Laravel 13 · PostgreSQL 16 · Filament 5.** The store installs like an app. Customers order through checkout, a **one-tap Buy now** or WhatsApp and pay cash on delivery or by **Bangla QR**, with home delivery or **free pickup from the shop**. Product photos of any shape become **square copies without cropping**, offer cards show the **live discount and days left**, and the FAQ takes delivery charges straight from the settings. The bilingual admin runs orders, stock, expenses, investor receipts, suppliers with their **opening balances** and purchase work orders, each **checkable by QR**.
 - **Result:** **670+ automated tests**, a backup page that checks each backup is intact, an encrypted (AES) off-site copy every week, and deploys that roll themselves back if a release fails.
 
-### 🏭 Naogaon Accessories: buyer website and delivery-challan ERP
+### <img src="icons/factory.svg" width="24" height="24" align="top" alt="" /> Naogaon Accessories: buyer website and delivery-challan ERP
 [Case Study](https://fringebytetech.com/services/garment-manufacturing-erp-software#case-study) · *Private deployment*
 
 <img src="naogaon-website.jpg" alt="Naogaon Accessories corporate website, desktop in English and mobile in Bangla" width="720" />
@@ -81,7 +82,11 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** **one Laravel 13 codebase** for both. The bilingual buyer website is edited from the ERP, buyers send RFQs with files, and every delivery challan can be checked by QR.
 - **Result:** staff update the website themselves, every change is logged, **170+ automated tests** and a Bangla user manual in the app.
 
-### 🤝 Amra 11 Jon Somobay Somiti: cooperative savings system
+<details>
+<summary><b>Three more case studies: a savings society, a surgeon's website and clinic system, and my own company's site</b></summary>
+<br/>
+
+### <img src="icons/piggy-bank.svg" width="24" height="24" align="top" alt="" /> Amra 11 Jon Somobay Somiti: cooperative savings system
 [Live](https://amra11jon.fringebytetech.com) · [Case Study](https://fringebytetech.com/services/somiti-software#case-study) · *Live since December 2026*
 
 <a href="https://fringebytetech.com/services/somiti-software#case-study"><img src="amra11jon-member-app.jpg" alt="Amra 11 Jon: a member's own account on a phone and the QR statement verification page (demo data)" width="720" /></a>
@@ -90,7 +95,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** rebuilt from scratch on **Laravel 13 · Filament 5.** Members log in with their mobile number. Deposits go from draft to posted with receipts and a warning on duplicates, SMS and email go out at once without a queue worker, statements carry a signed QR code, and the ledger fills itself from deposits, FDRs, land and expenses.
 - **Result:** every record moved with **nothing lost**, **130+ automated tests**, a backup every night with 30 days kept, an installable app (PWA) and a Bangla manual that changes with the user's role.
 
-### 🩺 Dr. Prodip Kumar Biswas: doctor's website and prescription system
+### <img src="icons/stethoscope.svg" width="24" height="24" align="top" alt="" /> Dr. Prodip Kumar Biswas: doctor's website and prescription system
 [Live](https://prodipkbiswas.com) · [Case Study](https://fringebytetech.com/services/doctor-website-e-prescription#case-study)
 
 <a href="https://prodipkbiswas.com"><img src="prodipkbiswas-homepage.png" alt="Dr. Prodip Kumar Biswas portfolio homepage" width="720" /></a>
@@ -99,7 +104,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **How:** **Laravel 13 · PHP 8.5 · MySQL.** A prescription screen with QR verification and a dose calculator by child's weight, patient, visit and billing screens by role, English and Bangla pages on 20+ operations and conditions for search, and a cron-based deploy that runs the tests first and rolls back if something breaks.
 - **Result:** **500+ automated tests**, nightly database backups in a password-protected admin, HTTPS forced with HSTS, and deploys that fix themselves if one fails, with no downtime.
 
-### 🏢 FringeByte Technologies: company website and private office system
+### <img src="icons/building-2.svg" width="24" height="24" align="top" alt="" /> FringeByte Technologies: company website and private office system
 [Live](https://fringebytetech.com) · *My own company · the office system is private*
 
 <a href="https://fringebytetech.com"><img src="fringebytetech-website.jpg" alt="FringeByte Technologies website, English on desktop and Bangla on mobile" width="720" /></a>
@@ -107,6 +112,8 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 - **Problem:** a software company has to show it can do what it sells. That means a website that ranks in two languages and a back office that runs the business without spreadsheets.
 - **How:** **Laravel 13 · PHP 8.5 · Tailwind · Alpine.** English and Bangla pages with hreflang and structured data, a blog with an Atom feed, `security.txt` and `llms.txt`. Behind it, an office system that takes each enquiry through quotation, project, invoice and a money receipt checkable by QR, with client ledgers, a cash book, profit and loss, and visitor counts without cookies.
 - **Result:** Google PageSpeed **100 / 100 / 100 / 100** on mobile (Dec 2026), **390+ automated tests**, a CI pipeline that tests and publishes every release, nightly database backups, and a full security review. Anything destructive asks for the password again.
+
+</details>
 
 ---
 
@@ -125,7 +132,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 
 ## Open source
 
-### 📦 [laravel-bangla](https://github.com/azizulbcse/laravel-bangla): Bangla for PHP and Laravel
+### <img src="icons/package.svg" width="24" height="24" align="top" alt="" /> [laravel-bangla](https://github.com/azizulbcse/laravel-bangla): Bangla for PHP and Laravel
 [![Tests](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml/badge.svg)](https://github.com/azizulbcse/laravel-bangla/actions/workflows/tests.yml) [![Packagist](https://img.shields.io/packagist/v/fringebyte/laravel-bangla.svg?label=packagist)](https://packagist.org/packages/fringebyte/laravel-bangla)
 
 Every Bangladeshi app ends up writing these helpers again, so I took them out of my production systems: Taka in lakh and crore (`৳ ১৯,৬৪,০০০`), amounts in words for receipts and vouchers (*আট লক্ষ এক হাজার … টাকা মাত্র*), Bangla digits and dates, and Bangladeshi mobile numbers cleaned up from any format, with the operator detected. For Laravel there are Blade directives and a `bd_mobile` validation rule. **No dependencies, 100+ tests, PHPStan at max level**, CI on PHP 8.2 to 8.5.
@@ -196,26 +203,12 @@ composer require fringebyte/laravel-bangla
 
 ## Tech stack
 
-<p align="center">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-<p align="center">
-  <img alt="Filament" src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black" />
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="GitHub Actions CI" src="https://img.shields.io/badge/GitHub_Actions_CI-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-<p align="center">
-  <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+| | |
+|---|---|
+| **Backend** | <img src="icons/php.svg" width="20" height="20" align="top" alt="" /> PHP &nbsp;&nbsp; <img src="icons/laravel.svg" width="20" height="20" align="top" alt="" /> Laravel &nbsp;&nbsp; <img src="icons/csharp.svg" width="20" height="20" align="top" alt="" /> C# &nbsp;&nbsp; <img src="icons/dotnetcore.svg" width="20" height="20" align="top" alt="" /> ASP.NET Core |
+| **Frontend** | <img src="icons/react.svg" width="20" height="20" align="top" alt="" /> React &nbsp;&nbsp; <img src="icons/nextjs.svg" width="20" height="20" align="top" alt="" /> Next.js &nbsp;&nbsp; <img src="icons/javascript.svg" width="20" height="20" align="top" alt="" /> JavaScript &nbsp;&nbsp; <img src="icons/tailwindcss.svg" width="20" height="20" align="top" alt="" /> Tailwind CSS |
+| **Database** | <img src="icons/postgresql.svg" width="20" height="20" align="top" alt="" /> PostgreSQL &nbsp;&nbsp; <img src="icons/mysql.svg" width="20" height="20" align="top" alt="" /> MySQL &nbsp;&nbsp; <img src="icons/oracle.svg" width="20" height="20" align="top" alt="" /> Oracle &nbsp;&nbsp; <img src="icons/microsoftsqlserver.svg" width="20" height="20" align="top" alt="" /> SQL Server |
+| **Admin and CI** | Filament &nbsp;&nbsp; <img src="icons/githubactions.svg" width="20" height="20" align="top" alt="" /> GitHub Actions |
 
 ---
 
