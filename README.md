@@ -24,11 +24,10 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <p align="center">
   <b>Recently shipped</b><br/>
   <sub>
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/hospital-management-software#case-study">CHTB HIMS</a>: each doctor's most-used medicines and doses as one-tap chips &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: free pickup from the shop at checkout, supplier records with opening balances, work orders on the shop's own letterhead &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a>: quotations, client ledgers and a cash book &nbsp;·&nbsp;
-  <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a>, an open-source package &nbsp;·&nbsp;
-  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/somiti-software#case-study">Amra 11 Jon Somobay Somiti</a>, a cooperative savings system &nbsp;·&nbsp;
-  <b>Dec 2026</b> · <a href="https://prodipkbiswas.com">Dr. Prodip Kumar Biswas</a>: bilingual SEO content and self-healing deploys
+  <b>Dec 2026</b> · <a href="https://github.com/azizulbcse/laravel-bangla">laravel-bangla</a>, an open-source package
   </sub>
 </p>
 
