@@ -100,6 +100,29 @@ A two-language website patients can find on Google, plus appointments, prescript
 </tr>
 </table>
 
+### <img src="icons/pill.svg" width="24" height="24" align="top" alt="" /> OushodHisab: pharmacy software for Bangladesh
+[Ask about it on WhatsApp](https://wa.me/8801728226580) · *My own product · in development*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<p><img src="oushodhisab-home.jpg" alt="OushodHisab first page, English on desktop and Bangla on mobile, with a sample receipt" width="400" /></p>
+
+</td>
+<td width="50%" valign="top">
+
+Pharmacies here sell medicine by the single tablet, which makes stock and bills hard to track by hand. OushodHisab is being built to count every tablet and to keep selling when the internet is down.
+
+- **Working now:** phone sign-in, Bangla and English, and data the database itself keeps separate for each shop
+- **Coming next:** the sales screen, stock with expiry dates, and customer dues
+
+Built with **Laravel, Vue and PostgreSQL**, with 60+ automated tests so far.
+
+</td>
+</tr>
+</table>
+
 <details>
 <summary><b>Two more: a savings society and my own company's site</b></summary>
 <br/>
