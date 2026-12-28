@@ -159,10 +159,10 @@ My company's website and the private system behind it, from quotation to invoice
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [ERP Software in Bangladesh: What It Does, What Decides the Cost, and How to Start](https://fringebytetech.com/blog/erp-software-bangladesh-guide) · <sub>24 Dec 2026</sub>
+- [From Khata to Software: Inventory and Accounts for Shops and Wholesalers in Bangladesh](https://fringebytetech.com/blog/shop-inventory-accounting-software) · <sub>24 Dec 2026</sub>
 - [Starting an Online Store in Bangladesh: What Your E-commerce Website Really Needs](https://fringebytetech.com/blog/ecommerce-website-bangladesh-guide) · <sub>09 Dec 2026</sub>
 - [Moving Your Somiti’s Accounts to Software: What to Know Before You Switch](https://fringebytetech.com/blog/somiti-software-before-you-switch) · <sub>09 Dec 2026</sub>
-- [What Happens When Your Domain or Hosting Expires, and How to Make Sure It Never Does](https://fringebytetech.com/blog/domain-hosting-expiry-what-happens) · <sub>09 Dec 2026</sub>
-- [How much does custom software cost in Bangladesh? 6 things that decide the price](https://fringebytetech.com/blog/custom-software-cost-bangladesh) · <sub>08 Dec 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated automatically every week from <a href="https://fringebytetech.com/blog">fringebytetech.com/blog</a>.</sub>
