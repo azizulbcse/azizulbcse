@@ -24,6 +24,7 @@ Some of it is new. Some of it is old desktop software I move to the web while it
 <p align="center">
   <b>Recently shipped</b><br/>
   <sub>
+  <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/erp-software#case-study">NHCSBD MIMS</a>: scheduled monthly deposit rates that leave past dues untouched, with one-click SMS to all members &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/hospital-management-software#case-study">CHTB HIMS</a>: each doctor's most-used medicines and doses as one-tap chips &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com/services/ecommerce-website-development#case-study">Muslim Ummah Mart</a>: shop pickup, supplier records and work orders &nbsp;·&nbsp;
   <b>Dec 2026</b> · <a href="https://fringebytetech.com">FringeByte office system</a>: quotations, client ledgers and a cash book &nbsp;·&nbsp;
